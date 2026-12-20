@@ -8,7 +8,7 @@
 - **官方评测 Attempt**：`167473`
 - **参评版本**：v1.0.0（对应本仓库 tag `attempt-167473`）
 - **官方最终得分**：**68.6667 / 100**（`status=scored`、`final`、`outcome=partial`、`harbor_reward=0.68666667`、`trace_factor=1.0`）
-- **仓库性质**：私有仓库。评审如需查看，请由仓库所有者向评审账号开放读取权限。
+- **仓库性质**：公开仓库，评审无需登录即可查看。
 
 ## 先看什么
 
@@ -65,6 +65,6 @@ python3 submission/scripts/check_result_contract.py \
 ## 版本对应关系
 
 - Tag `attempt-167473` 对应参评 Skill v1.0.0（原始评分 commit `86be765`）。
-- 本私有仓库中的 `submission/` 保留参评 Skill 代码与文档；`submission/GITHUB_URL.txt` 已更新为本私有仓库 tag 链接。
+- 本公开仓库中的 `submission/` 保留参评 Skill 代码与文档；`submission/GITHUB_URL.txt` 已更新为本公开仓库 tag 链接。
 - `dev/v1.1/` 的改进没有参与 Attempt 167473 的官方评分，不应把 68.6667 分归到 v1.1。
 - 早前 Attempt 163012 因评测平台 Harbor 返回 `JudgeUnavailable` 得到 `evaluation_error`（`score_is_final=false`），不是有效成绩。

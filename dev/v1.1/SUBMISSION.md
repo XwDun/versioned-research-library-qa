@@ -41,7 +41,7 @@
 - Python >= 3.8 标准库（`sqlite3`，FTS5 可选）。
 - 可选外部工具：`pdftotext`/`pdfinfo`、`pdftoppm`+`tesseract`、`antiword`/`catdoc`/`pandoc`/`libreoffice`；缺失时记录限制并降级。
 - 主要文件：`SKILL.md`、`scripts/kb_repair.py`、`scripts/kb_core.py`、`scripts/kb_index.py`、`scripts/kb_contract.py`、`scripts/check_result_contract.py`、`references/*.md`、`assets/minimal-demo/`。
-- Private GitHub work link: https://github.com/XwDun/versioned-research-library-qa/tree/attempt-167473 (reviewers need read access; also recorded in `GITHUB_URL.txt`).
+- Public GitHub work link: https://github.com/XwDun/versioned-research-library-qa/tree/attempt-167473 (also recorded in `GITHUB_URL.txt`).
 - 本提交包不含任何账号凭证或 API Key，也不含预制正式答案。
 
 ## 本次改进（相对上一版）
