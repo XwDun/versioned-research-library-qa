@@ -1,2 +1,2 @@
-https://github.com/XwDun/field-atlas/tree/main/challenges/challenge-80dd5ddc
+https://github.com/XwDun/versioned-research-library-qa/tree/attempt-167473
 SKILL.md
