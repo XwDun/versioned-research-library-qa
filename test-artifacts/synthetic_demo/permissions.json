@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "total": 9,
+    "readable": 9,
+    "restricted": 0,
+    "inaccessible": 0
+  },
+  "files": [
+    {
+      "doc_id": "D001",
+      "rel_path": "library/archive/protocol_v2_copy.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D002",
+      "rel_path": "library/catalog.json",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D003",
+      "rel_path": "library/empty.txt",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D004",
+      "rel_path": "library/metadata.csv",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D005",
+      "rel_path": "library/protocol_v1.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D006",
+      "rel_path": "library/protocol_v2.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D007",
+      "rel_path": "library/validation_a.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D008",
+      "rel_path": "library/validation_b.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    },
+    {
+      "doc_id": "D009",
+      "rel_path": "library/version_notes.md",
+      "access_class": "public_read",
+      "mode_octal": "0o666",
+      "readable": true,
+      "symlink": false,
+      "symlink_target": null,
+      "inside_root": true,
+      "reason": null
+    }
+  ],
+  "restricted": [],
+  "inaccessible": []
+}

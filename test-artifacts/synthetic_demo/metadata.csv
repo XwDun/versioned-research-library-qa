@@ -1,0 +1,10 @@
+﻿doc_id,rel_path,title,authors,year,date,version_label,version_status,language,doi,arxiv_id,document_type,source,sha256,aliases
+D001,library/archive/protocol_v2_copy.md,Assay Protocol,Demo Lab,2024,2024-06-15,v2,current,en,,,,,bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1,protocol_v2_copy.md | protocol_v2_copy | Assay Protocol | protocol v2 | Protocol v2 copy | library/protocol_v2.md | protocol_v1.md | protocol_v2.md
+D002,library/catalog.json,Catalog,,,,,reference,en,,,,,55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe,catalog.json | catalog | Catalog
+D003,library/empty.txt,Empty,,,,unversioned,unknown,,,,,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,empty.txt | empty | Empty
+D004,library/metadata.csv,Metadata,,,,,reference,en,,,,,3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8,metadata.csv | metadata | Metadata
+D005,library/protocol_v1.md,Assay Protocol,Demo Lab,2023,2023-03-10,v1,superseded,en,,,,,b740a616e021ee306ae78bdf3580ae0b9050a340433d29e01df1d93b14533e85,protocol_v1.md | protocol_v1 | Assay Protocol | protocol | Protocol v1 | protocol_v2_copy.md | protocol_v2.md
+D006,library/protocol_v2.md,Assay Protocol,Demo Lab,2024,2024-06-15,v2,current,en,,,,,bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1,protocol_v2.md | protocol_v2 | Assay Protocol | protocol | Protocol v2 | protocol_v2_copy.md | protocol_v1.md
+D007,library/validation_a.md,Validation A,,,,unversioned,current,en,,,,,5c4f8f9dde4491121bf5d6db43bed4a42f0fd1b067fc434b304449b29e3a8c0c,validation_a.md | validation_a | Validation A | validation a
+D008,library/validation_b.md,Validation B,,,,unversioned,current,en,,,,,4169bd0c1cfc19ae05154f183469a52a234a2045957091f56bb3c8b47f0cc29f,validation_b.md | validation_b | Validation B | validation b
+D009,library/version_notes.md,Administrative Version Notes,,,,,reference,en,,,,,9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02,version_notes.md | version_notes | Administrative Version Notes | version notes

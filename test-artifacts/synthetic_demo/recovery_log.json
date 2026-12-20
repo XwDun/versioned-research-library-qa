@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "actions": 9,
+    "recovered": 0,
+    "skipped_not_bypassed": 0,
+    "rebuilt": 0
+  },
+  "actions": [
+    {
+      "action": "skip_empty_file",
+      "target": "library/empty.txt",
+      "outcome": "skipped",
+      "reason": "file is empty (0 bytes)",
+      "evidence": {
+        "doc_id": "D003",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "action": "backup_existing_register",
+      "target": "library/catalog.json",
+      "outcome": "backed_up",
+      "reason": "preserve original input before rebuilding derived index",
+      "evidence": {
+        "backup": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_work\\backups\\library\\catalog.json",
+        "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe"
+      }
+    },
+    {
+      "action": "resolve_register_reference",
+      "target": "library/catalog.json",
+      "outcome": "unresolved",
+      "reason": "1 register reference(s) did not match any actual file",
+      "evidence": {
+        "missing_references": [
+          "missing_old.md"
+        ]
+      }
+    },
+    {
+      "action": "flag_hash_mismatch",
+      "target": "library/catalog.json",
+      "outcome": "recorded",
+      "reason": "register hash disagrees with actual file hash",
+      "evidence": {
+        "mismatches": [
+          {
+            "reference": "protocol_v1.md",
+            "doc_id": "D001",
+            "register_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "actual_sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1"
+          }
+        ]
+      }
+    },
+    {
+      "action": "backup_existing_register",
+      "target": "library/metadata.csv",
+      "outcome": "backed_up",
+      "reason": "preserve original input before rebuilding derived index",
+      "evidence": {
+        "backup": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_work\\backups\\library\\metadata.csv",
+        "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8"
+      }
+    },
+    {
+      "action": "deduplicate_copy",
+      "target": "D006",
+      "outcome": "recorded",
+      "reason": "byte-identical files (identical SHA-256)",
+      "evidence": {
+        "group_id": "DUP001",
+        "members": [
+          "D001",
+          "D006"
+        ]
+      }
+    },
+    {
+      "action": "link_alias_group",
+      "target": "ALG001",
+      "outcome": "recorded",
+      "reason": "filenames/titles normalise to the same key after removing copy/version markers",
+      "evidence": {
+        "members": [
+          "D001",
+          "D005",
+          "D006"
+        ]
+      }
+    },
+    {
+      "action": "flag_version_uncertainty",
+      "target": "VG002",
+      "outcome": "requires_review",
+      "reason": "No explicit administrative designation; selected highest version/date heuristically.",
+      "evidence": {
+        "kind": "inferred_current_version",
+        "group_id": "VG002",
+        "selected_doc_id": "D007",
+        "reason": "No explicit administrative designation; selected highest version/date heuristically.",
+        "candidates": [
+          "D007"
+        ]
+      }
+    },
+    {
+      "action": "flag_version_uncertainty",
+      "target": "VG003",
+      "outcome": "requires_review",
+      "reason": "No explicit administrative designation; selected highest version/date heuristically.",
+      "evidence": {
+        "kind": "inferred_current_version",
+        "group_id": "VG003",
+        "selected_doc_id": "D008",
+        "reason": "No explicit administrative designation; selected highest version/date heuristically.",
+        "candidates": [
+          "D008"
+        ]
+      }
+    }
+  ],
+  "existing_index_audit": {
+    "registers_checked": [
+      {
+        "source": "library/catalog.json",
+        "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe",
+        "records_seen": 2,
+        "matched_documents": [
+          "D001"
+        ],
+        "missing_references": [
+          "missing_old.md"
+        ],
+        "unindexed_documents": [
+          "D003",
+          "D005",
+          "D006",
+          "D007",
+          "D008"
+        ],
+        "hash_mismatches": [
+          {
+            "reference": "protocol_v1.md",
+            "doc_id": "D001",
+            "register_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "actual_sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1"
+          }
+        ],
+        "duplicate_register_entries": []
+      },
+      {
+        "source": "library/metadata.csv",
+        "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8",
+        "records_seen": 3,
+        "matched_documents": [
+          "D001"
+        ],
+        "missing_references": [],
+        "unindexed_documents": [
+          "D003",
+          "D005",
+          "D006",
+          "D007",
+          "D008"
+        ],
+        "hash_mismatches": [],
+        "duplicate_register_entries": []
+      }
+    ],
+    "issues": [
+      {
+        "kind": "dangling_register_reference",
+        "source": "library/catalog.json",
+        "detail": [
+          "missing_old.md"
+        ]
+      },
+      {
+        "kind": "hash_mismatch",
+        "source": "library/catalog.json",
+        "detail": [
+          {
+            "reference": "protocol_v1.md",
+            "doc_id": "D001",
+            "register_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "actual_sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1"
+          }
+        ]
+      },
+      {
+        "kind": "unindexed_documents",
+        "source": "library/catalog.json",
+        "detail": [
+          "D003",
+          "D005",
+          "D006",
+          "D007",
+          "D008"
+        ]
+      },
+      {
+        "kind": "unindexed_documents",
+        "source": "library/metadata.csv",
+        "detail": [
+          "D003",
+          "D005",
+          "D006",
+          "D007",
+          "D008"
+        ]
+      }
+    ],
+    "backups": [
+      {
+        "source": "library/catalog.json",
+        "backup": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_work\\backups\\library\\catalog.json",
+        "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe"
+      },
+      {
+        "source": "library/metadata.csv",
+        "backup": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_work\\backups\\library\\metadata.csv",
+        "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8"
+      }
+    ],
+    "sqlite_files": []
+  }
+}

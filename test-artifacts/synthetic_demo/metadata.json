@@ -1,0 +1,714 @@
+[
+  {
+    "doc_id": "D001",
+    "rel_path": "library/archive/protocol_v2_copy.md",
+    "title": "Assay Protocol",
+    "authors": [
+      "Demo Lab"
+    ],
+    "year": 2024,
+    "date": "2024-06-15",
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "v2",
+    "version_status": "current",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": "public",
+    "aliases": [
+      "protocol_v2_copy.md",
+      "protocol_v2_copy",
+      "Assay Protocol",
+      "protocol v2",
+      "Protocol v2 copy",
+      "library/protocol_v2.md",
+      "protocol_v1.md",
+      "protocol_v2.md"
+    ],
+    "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Assay Protocol",
+        "method": "document_properties",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "authors",
+        "value": [
+          "Demo Lab"
+        ],
+        "method": "document_properties",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "date",
+        "value": "2024-06-15",
+        "method": "document_properties",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "year",
+        "value": 2024,
+        "method": "metadata_or_text",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "version_label",
+        "value": "2.0",
+        "method": "document_properties",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "version_status",
+        "value": "current",
+        "method": "document_properties",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/archive/protocol_v2_copy.md",
+        "locator": ""
+      },
+      {
+        "field": "version",
+        "value": "2.0",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row4",
+        "locator": "row 4",
+        "raw_record": {
+          "_row": 4,
+          "file": "archive/protocol_v2_copy.md",
+          "alias": "Protocol v2 copy",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "version_status",
+        "value": "current",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row4",
+        "locator": "row 4",
+        "raw_record": {
+          "_row": 4,
+          "file": "archive/protocol_v2_copy.md",
+          "alias": "Protocol v2 copy",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "aliases",
+        "value": "Protocol v2 copy",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row4",
+        "locator": "row 4",
+        "raw_record": {
+          "_row": 4,
+          "file": "archive/protocol_v2_copy.md",
+          "alias": "Protocol v2 copy",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "permissions_policy",
+        "value": "public",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row4",
+        "locator": "row 4",
+        "raw_record": {
+          "_row": 4,
+          "file": "archive/protocol_v2_copy.md",
+          "alias": "Protocol v2 copy",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D002",
+    "rel_path": "library/catalog.json",
+    "title": "Catalog",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": null,
+    "version_status": "reference",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "catalog.json",
+      "catalog",
+      "Catalog"
+    ],
+    "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Catalog",
+        "method": "filename_stem",
+        "source": "library/catalog.json",
+        "locator": ""
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/catalog.json",
+        "locator": ""
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D003",
+    "rel_path": "library/empty.txt",
+    "title": "Empty",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "unversioned",
+    "version_status": "unknown",
+    "language": null,
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "empty.txt",
+      "empty",
+      "Empty"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "provenance": [],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D004",
+    "rel_path": "library/metadata.csv",
+    "title": "Metadata",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": null,
+    "version_status": "reference",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "metadata.csv",
+      "metadata",
+      "Metadata"
+    ],
+    "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Metadata",
+        "method": "filename_stem",
+        "source": "library/metadata.csv",
+        "locator": ""
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/metadata.csv",
+        "locator": ""
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D005",
+    "rel_path": "library/protocol_v1.md",
+    "title": "Assay Protocol",
+    "authors": [
+      "Demo Lab"
+    ],
+    "year": 2023,
+    "date": "2023-03-10",
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "v1",
+    "version_status": "superseded",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": "public",
+    "aliases": [
+      "protocol_v1.md",
+      "protocol_v1",
+      "Assay Protocol",
+      "protocol",
+      "Protocol v1",
+      "protocol_v2_copy.md",
+      "protocol_v2.md"
+    ],
+    "sha256": "b740a616e021ee306ae78bdf3580ae0b9050a340433d29e01df1d93b14533e85",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Assay Protocol",
+        "method": "document_properties",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "authors",
+        "value": [
+          "Demo Lab"
+        ],
+        "method": "document_properties",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "date",
+        "value": "2023-03-10",
+        "method": "document_properties",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "year",
+        "value": 2023,
+        "method": "metadata_or_text",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "version_label",
+        "value": "1.0",
+        "method": "document_properties",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "version_status",
+        "value": "superseded",
+        "method": "document_properties",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/protocol_v1.md",
+        "locator": ""
+      },
+      {
+        "field": "version",
+        "value": "1.0",
+        "method": "metadata_record",
+        "source": "library/catalog.json#row1",
+        "locator": "row 1",
+        "raw_record": {
+          "file": "protocol_v1.md",
+          "version": "1.0",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "_row": 1
+        }
+      },
+      {
+        "field": "version",
+        "value": "1.0",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row2",
+        "locator": "row 2",
+        "raw_record": {
+          "_row": 2,
+          "file": "protocol_v1.md",
+          "alias": "Protocol v1",
+          "version": "1.0",
+          "status": "superseded",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "version_status",
+        "value": "superseded",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row2",
+        "locator": "row 2",
+        "raw_record": {
+          "_row": 2,
+          "file": "protocol_v1.md",
+          "alias": "Protocol v1",
+          "version": "1.0",
+          "status": "superseded",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "aliases",
+        "value": "Protocol v1",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row2",
+        "locator": "row 2",
+        "raw_record": {
+          "_row": 2,
+          "file": "protocol_v1.md",
+          "alias": "Protocol v1",
+          "version": "1.0",
+          "status": "superseded",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      },
+      {
+        "field": "permissions_policy",
+        "value": "public",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row2",
+        "locator": "row 2",
+        "raw_record": {
+          "_row": 2,
+          "file": "protocol_v1.md",
+          "alias": "Protocol v1",
+          "version": "1.0",
+          "status": "superseded",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": ""
+        }
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D006",
+    "rel_path": "library/protocol_v2.md",
+    "title": "Assay Protocol",
+    "authors": [
+      "Demo Lab"
+    ],
+    "year": 2024,
+    "date": "2024-06-15",
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "v2",
+    "version_status": "current",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": "public",
+    "aliases": [
+      "protocol_v2.md",
+      "protocol_v2",
+      "Assay Protocol",
+      "protocol",
+      "Protocol v2",
+      "protocol_v2_copy.md",
+      "protocol_v1.md"
+    ],
+    "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Assay Protocol",
+        "method": "document_properties",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "authors",
+        "value": [
+          "Demo Lab"
+        ],
+        "method": "document_properties",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "date",
+        "value": "2024-06-15",
+        "method": "document_properties",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "year",
+        "value": 2024,
+        "method": "metadata_or_text",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "version_label",
+        "value": "2.0",
+        "method": "document_properties",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "version_status",
+        "value": "current",
+        "method": "document_properties",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/protocol_v2.md",
+        "locator": ""
+      },
+      {
+        "field": "version",
+        "value": "2.0",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row3",
+        "locator": "row 3",
+        "raw_record": {
+          "_row": 3,
+          "file": "protocol_v2.md",
+          "alias": "Protocol v2",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": "protocol_v1.md"
+        }
+      },
+      {
+        "field": "version_status",
+        "value": "current",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row3",
+        "locator": "row 3",
+        "raw_record": {
+          "_row": 3,
+          "file": "protocol_v2.md",
+          "alias": "Protocol v2",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": "protocol_v1.md"
+        }
+      },
+      {
+        "field": "aliases",
+        "value": "Protocol v2",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row3",
+        "locator": "row 3",
+        "raw_record": {
+          "_row": 3,
+          "file": "protocol_v2.md",
+          "alias": "Protocol v2",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": "protocol_v1.md"
+        }
+      },
+      {
+        "field": "supersedes",
+        "value": "protocol_v1.md",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row3",
+        "locator": "row 3",
+        "raw_record": {
+          "_row": 3,
+          "file": "protocol_v2.md",
+          "alias": "Protocol v2",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": "protocol_v1.md"
+        }
+      },
+      {
+        "field": "permissions_policy",
+        "value": "public",
+        "method": "metadata_record",
+        "source": "library/metadata.csv#row3",
+        "locator": "row 3",
+        "raw_record": {
+          "_row": 3,
+          "file": "protocol_v2.md",
+          "alias": "Protocol v2",
+          "version": "2.0",
+          "status": "current",
+          "access": "public",
+          "owner": "Demo Lab",
+          "supersedes": "protocol_v1.md"
+        }
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D007",
+    "rel_path": "library/validation_a.md",
+    "title": "Validation A",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "unversioned",
+    "version_status": "current",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "validation_a.md",
+      "validation_a",
+      "Validation A",
+      "validation a"
+    ],
+    "sha256": "5c4f8f9dde4491121bf5d6db43bed4a42f0fd1b067fc434b304449b29e3a8c0c",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Validation A",
+        "method": "first_heading",
+        "source": "library/validation_a.md",
+        "locator": "para 1"
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/validation_a.md",
+        "locator": ""
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D008",
+    "rel_path": "library/validation_b.md",
+    "title": "Validation B",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": "unversioned",
+    "version_status": "current",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "validation_b.md",
+      "validation_b",
+      "Validation B",
+      "validation b"
+    ],
+    "sha256": "4169bd0c1cfc19ae05154f183469a52a234a2045957091f56bb3c8b47f0cc29f",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Validation B",
+        "method": "first_heading",
+        "source": "library/validation_b.md",
+        "locator": "para 1"
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/validation_b.md",
+        "locator": ""
+      }
+    ],
+    "conflicts": []
+  },
+  {
+    "doc_id": "D009",
+    "rel_path": "library/version_notes.md",
+    "title": "Administrative Version Notes",
+    "authors": [],
+    "year": null,
+    "date": null,
+    "doi": null,
+    "arxiv_id": null,
+    "version_label": null,
+    "version_status": "reference",
+    "language": "en",
+    "tags": [],
+    "source": null,
+    "document_type": null,
+    "permissions_policy": null,
+    "aliases": [
+      "version_notes.md",
+      "version_notes",
+      "Administrative Version Notes",
+      "version notes"
+    ],
+    "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+    "provenance": [
+      {
+        "field": "title",
+        "value": "Administrative Version Notes",
+        "method": "first_heading",
+        "source": "library/version_notes.md",
+        "locator": "para 1"
+      },
+      {
+        "field": "language",
+        "value": "en",
+        "method": "text_statistics",
+        "source": "library/version_notes.md",
+        "locator": ""
+      }
+    ],
+    "conflicts": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "group_id": "DUP001",
+    "kind": "exact_hash",
+    "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+    "size_bytes": 245,
+    "canonical_doc_id": "D006",
+    "members": [
+      {
+        "doc_id": "D001",
+        "rel_path": "library/archive/protocol_v2_copy.md",
+        "version_label": "v2",
+        "version_status": "current"
+      },
+      {
+        "doc_id": "D006",
+        "rel_path": "library/protocol_v2.md",
+        "version_label": "v2",
+        "version_status": "current"
+      }
+    ],
+    "reason": "byte-identical files (identical SHA-256)",
+    "evidence": [
+      {
+        "type": "sha256_equal",
+        "value": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+        "members": [
+          "D001",
+          "D006"
+        ]
+      }
+    ]
+  }
+]

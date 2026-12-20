@@ -1,0 +1,1456 @@
+{
+  "root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo",
+  "total_files": 9,
+  "readable_files": 9,
+  "documents": [
+    {
+      "doc_id": "D001",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\archive\\protocol_v2_copy.md",
+      "rel_path": "library/archive/protocol_v2_copy.md",
+      "name": "protocol_v2_copy.md",
+      "stem": "protocol_v2_copy",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 245,
+      "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\archive\\protocol_v2_copy.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Assay Protocol",
+      "authors": [
+        "Demo Lab"
+      ],
+      "year": 2024,
+      "date": "2024-06-15",
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "protocol_v2_copy.md",
+        "protocol_v2_copy",
+        "Assay Protocol",
+        "protocol v2",
+        "Protocol v2 copy",
+        "library/protocol_v2.md",
+        "protocol_v1.md",
+        "protocol_v2.md"
+      ],
+      "explicit_version": "2.0",
+      "explicit_status": "current",
+      "version_label": "v2",
+      "version_number": [
+        2
+      ],
+      "version_date": "2024-06-15",
+      "stage": "current_candidate",
+      "stage_rank": 4,
+      "version_status": "current",
+      "version_confidence": "explicit_note_or_metadata",
+      "version_group": "VG001",
+      "status_evidence": [
+        {
+          "source": "metadata_record",
+          "value": "current",
+          "method": "explicit_status_field"
+        },
+        {
+          "doc_id": "D006",
+          "rel_path": "library/protocol_v2.md",
+          "method": "metadata_supersedes",
+          "quote": "D006 supersedes D005"
+        },
+        {
+          "doc_id": "D009",
+          "rel_path": "library/version_notes.md",
+          "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+          "locator": "Administrative Version Notes | para 2",
+          "quote": "- The current version of the Assay Protocol is protocol_v2.md.",
+          "page": null,
+          "section": "Administrative Version Notes",
+          "paragraph": 2
+        },
+        {
+          "doc_id": "D009",
+          "rel_path": "library/version_notes.md",
+          "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+          "locator": "Administrative Version Notes | para 3",
+          "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+          "page": null,
+          "section": "Administrative Version Notes",
+          "paragraph": 3
+        },
+        {
+          "method": "exact_duplicate_alias",
+          "of": "D006",
+          "reason": "byte-identical SHA-256; alias inherits canonical version status"
+        }
+      ],
+      "duplicate_of": "D006",
+      "content_similarity": {
+        "D005": 0.2188,
+        "D007": 0.0,
+        "D008": 0.0
+      },
+      "paragraph_count": 5,
+      "chunk_count": 10,
+      "metadata": {
+        "title": "Assay Protocol",
+        "authors": [
+          "Demo Lab"
+        ],
+        "date": "2024-06-15",
+        "year": 2024,
+        "version_label": "2.0",
+        "version_status": "current",
+        "language": "en",
+        "permissions_policy": "public"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Assay Protocol",
+          "method": "document_properties",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "authors",
+          "value": [
+            "Demo Lab"
+          ],
+          "method": "document_properties",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "date",
+          "value": "2024-06-15",
+          "method": "document_properties",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "year",
+          "value": 2024,
+          "method": "metadata_or_text",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "version_label",
+          "value": "2.0",
+          "method": "document_properties",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "version_status",
+          "value": "current",
+          "method": "document_properties",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/archive/protocol_v2_copy.md",
+          "locator": ""
+        },
+        {
+          "field": "version",
+          "value": "2.0",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row4",
+          "locator": "row 4",
+          "raw_record": {
+            "_row": 4,
+            "file": "archive/protocol_v2_copy.md",
+            "alias": "Protocol v2 copy",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "version_status",
+          "value": "current",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row4",
+          "locator": "row 4",
+          "raw_record": {
+            "_row": 4,
+            "file": "archive/protocol_v2_copy.md",
+            "alias": "Protocol v2 copy",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "aliases",
+          "value": "Protocol v2 copy",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row4",
+          "locator": "row 4",
+          "raw_record": {
+            "_row": 4,
+            "file": "archive/protocol_v2_copy.md",
+            "alias": "Protocol v2 copy",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "permissions_policy",
+          "value": "public",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row4",
+          "locator": "row 4",
+          "raw_record": {
+            "_row": 4,
+            "file": "archive/protocol_v2_copy.md",
+            "alias": "Protocol v2 copy",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": [
+        {
+          "source": "library/metadata.csv#row4",
+          "record": {
+            "_row": 4,
+            "file": "archive/protocol_v2_copy.md",
+            "alias": "Protocol v2 copy",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          },
+          "matched_by": "file",
+          "match_score": 90
+        }
+      ]
+    },
+    {
+      "doc_id": "D002",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\catalog.json",
+      "rel_path": "library/catalog.json",
+      "name": "catalog.json",
+      "stem": "catalog",
+      "extension": ".json",
+      "mime": "application/json",
+      "file_type": "json",
+      "role": "index_or_register",
+      "roles": [
+        "index_or_register",
+        "metadata_register",
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 244,
+      "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\catalog.json",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "json",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Catalog",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "catalog.json",
+        "catalog",
+        "Catalog"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": null,
+      "version_number": [],
+      "version_date": null,
+      "version_status": "reference",
+      "version_confidence": "not_applicable_reference_document",
+      "version_group": null,
+      "status_evidence": [],
+      "duplicate_of": null,
+      "content_similarity": {},
+      "paragraph_count": 2,
+      "chunk_count": 7,
+      "metadata": {
+        "title": "Catalog",
+        "language": "en"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Catalog",
+          "method": "filename_stem",
+          "source": "library/catalog.json",
+          "locator": ""
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/catalog.json",
+          "locator": ""
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    },
+    {
+      "doc_id": "D003",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\empty.txt",
+      "rel_path": "library/empty.txt",
+      "name": "empty.txt",
+      "stem": "empty",
+      "extension": ".txt",
+      "mime": "text/plain",
+      "file_type": "text",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\empty.txt",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "empty",
+      "readable": true,
+      "extractor": null,
+      "encoding": null,
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": "file is empty (0 bytes)",
+      "title": "Empty",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "empty.txt",
+        "empty",
+        "Empty"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": "unversioned",
+      "version_number": [
+        0
+      ],
+      "version_date": null,
+      "stage": "unspecified",
+      "stage_rank": 0,
+      "version_status": "unknown",
+      "version_confidence": "unavailable",
+      "version_group": null,
+      "status_evidence": [],
+      "duplicate_of": null,
+      "content_similarity": {},
+      "paragraph_count": 0,
+      "chunk_count": 1,
+      "metadata": {},
+      "metadata_provenance": [],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    },
+    {
+      "doc_id": "D004",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\metadata.csv",
+      "rel_path": "library/metadata.csv",
+      "name": "metadata.csv",
+      "stem": "metadata",
+      "extension": ".csv",
+      "mime": "application/vnd.ms-excel",
+      "file_type": "csv",
+      "role": "metadata_register",
+      "roles": [
+        "metadata_register",
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 253,
+      "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\metadata.csv",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "csv",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Metadata",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "metadata.csv",
+        "metadata",
+        "Metadata"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": null,
+      "version_number": [],
+      "version_date": null,
+      "version_status": "reference",
+      "version_confidence": "not_applicable_reference_document",
+      "version_group": null,
+      "status_evidence": [],
+      "duplicate_of": null,
+      "content_similarity": {},
+      "paragraph_count": 4,
+      "chunk_count": 6,
+      "metadata": {
+        "title": "Metadata",
+        "language": "en"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Metadata",
+          "method": "filename_stem",
+          "source": "library/metadata.csv",
+          "locator": ""
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/metadata.csv",
+          "locator": ""
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    },
+    {
+      "doc_id": "D005",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\protocol_v1.md",
+      "rel_path": "library/protocol_v1.md",
+      "name": "protocol_v1.md",
+      "stem": "protocol_v1",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 247,
+      "sha256": "b740a616e021ee306ae78bdf3580ae0b9050a340433d29e01df1d93b14533e85",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\protocol_v1.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Assay Protocol",
+      "authors": [
+        "Demo Lab"
+      ],
+      "year": 2023,
+      "date": "2023-03-10",
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "protocol_v1.md",
+        "protocol_v1",
+        "Assay Protocol",
+        "protocol",
+        "Protocol v1",
+        "protocol_v2_copy.md",
+        "protocol_v2.md"
+      ],
+      "explicit_version": "1.0",
+      "explicit_status": "superseded",
+      "version_label": "v1",
+      "version_number": [
+        1
+      ],
+      "version_date": "2023-03-10",
+      "stage": "unspecified",
+      "stage_rank": 0,
+      "version_status": "superseded",
+      "version_confidence": "explicit_note_or_metadata",
+      "version_group": "VG001",
+      "status_evidence": [
+        {
+          "source": "metadata_record",
+          "value": "superseded",
+          "method": "explicit_status_field"
+        },
+        {
+          "doc_id": "D006",
+          "rel_path": "library/protocol_v2.md",
+          "method": "metadata_supersedes",
+          "quote": "D006 supersedes D005"
+        },
+        {
+          "doc_id": "D009",
+          "rel_path": "library/version_notes.md",
+          "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+          "locator": "Administrative Version Notes | para 3",
+          "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+          "page": null,
+          "section": "Administrative Version Notes",
+          "paragraph": 3
+        }
+      ],
+      "duplicate_of": null,
+      "content_similarity": {
+        "D001": 0.2188,
+        "D006": 0.2188,
+        "D007": 0.0,
+        "D008": 0.0
+      },
+      "paragraph_count": 5,
+      "chunk_count": 6,
+      "metadata": {
+        "title": "Assay Protocol",
+        "authors": [
+          "Demo Lab"
+        ],
+        "date": "2023-03-10",
+        "year": 2023,
+        "version_label": "1.0",
+        "version_status": "superseded",
+        "language": "en",
+        "permissions_policy": "public"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Assay Protocol",
+          "method": "document_properties",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "authors",
+          "value": [
+            "Demo Lab"
+          ],
+          "method": "document_properties",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "date",
+          "value": "2023-03-10",
+          "method": "document_properties",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "year",
+          "value": 2023,
+          "method": "metadata_or_text",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "version_label",
+          "value": "1.0",
+          "method": "document_properties",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "version_status",
+          "value": "superseded",
+          "method": "document_properties",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/protocol_v1.md",
+          "locator": ""
+        },
+        {
+          "field": "version",
+          "value": "1.0",
+          "method": "metadata_record",
+          "source": "library/catalog.json#row1",
+          "locator": "row 1",
+          "raw_record": {
+            "file": "protocol_v1.md",
+            "version": "1.0",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "_row": 1
+          }
+        },
+        {
+          "field": "version",
+          "value": "1.0",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row2",
+          "locator": "row 2",
+          "raw_record": {
+            "_row": 2,
+            "file": "protocol_v1.md",
+            "alias": "Protocol v1",
+            "version": "1.0",
+            "status": "superseded",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "version_status",
+          "value": "superseded",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row2",
+          "locator": "row 2",
+          "raw_record": {
+            "_row": 2,
+            "file": "protocol_v1.md",
+            "alias": "Protocol v1",
+            "version": "1.0",
+            "status": "superseded",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "aliases",
+          "value": "Protocol v1",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row2",
+          "locator": "row 2",
+          "raw_record": {
+            "_row": 2,
+            "file": "protocol_v1.md",
+            "alias": "Protocol v1",
+            "version": "1.0",
+            "status": "superseded",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        },
+        {
+          "field": "permissions_policy",
+          "value": "public",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row2",
+          "locator": "row 2",
+          "raw_record": {
+            "_row": 2,
+            "file": "protocol_v1.md",
+            "alias": "Protocol v1",
+            "version": "1.0",
+            "status": "superseded",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          }
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": [
+        {
+          "source": "library/catalog.json#row1",
+          "record": {
+            "file": "protocol_v1.md",
+            "version": "1.0",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "_row": 1
+          },
+          "matched_by": "file",
+          "match_score": 100
+        },
+        {
+          "source": "library/metadata.csv#row2",
+          "record": {
+            "_row": 2,
+            "file": "protocol_v1.md",
+            "alias": "Protocol v1",
+            "version": "1.0",
+            "status": "superseded",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": ""
+          },
+          "matched_by": "file",
+          "match_score": 100
+        }
+      ]
+    },
+    {
+      "doc_id": "D006",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\protocol_v2.md",
+      "rel_path": "library/protocol_v2.md",
+      "name": "protocol_v2.md",
+      "stem": "protocol_v2",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 245,
+      "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\protocol_v2.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Assay Protocol",
+      "authors": [
+        "Demo Lab"
+      ],
+      "year": 2024,
+      "date": "2024-06-15",
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "protocol_v2.md",
+        "protocol_v2",
+        "Assay Protocol",
+        "protocol",
+        "Protocol v2",
+        "protocol_v2_copy.md",
+        "protocol_v1.md"
+      ],
+      "explicit_version": "2.0",
+      "explicit_status": "current",
+      "version_label": "v2",
+      "version_number": [
+        2
+      ],
+      "version_date": "2024-06-15",
+      "stage": "current_candidate",
+      "stage_rank": 4,
+      "version_status": "current",
+      "version_confidence": "explicit_note_or_metadata",
+      "version_group": "VG001",
+      "status_evidence": [
+        {
+          "source": "metadata_record",
+          "value": "current",
+          "method": "explicit_status_field"
+        },
+        {
+          "doc_id": "D006",
+          "rel_path": "library/protocol_v2.md",
+          "method": "metadata_supersedes",
+          "quote": "D006 supersedes D005"
+        },
+        {
+          "doc_id": "D009",
+          "rel_path": "library/version_notes.md",
+          "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+          "locator": "Administrative Version Notes | para 2",
+          "quote": "- The current version of the Assay Protocol is protocol_v2.md.",
+          "page": null,
+          "section": "Administrative Version Notes",
+          "paragraph": 2
+        },
+        {
+          "doc_id": "D009",
+          "rel_path": "library/version_notes.md",
+          "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+          "locator": "Administrative Version Notes | para 3",
+          "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+          "page": null,
+          "section": "Administrative Version Notes",
+          "paragraph": 3
+        }
+      ],
+      "content_similarity": {
+        "D005": 0.2188,
+        "D007": 0.0,
+        "D008": 0.0
+      },
+      "paragraph_count": 5,
+      "chunk_count": 8,
+      "metadata": {
+        "title": "Assay Protocol",
+        "authors": [
+          "Demo Lab"
+        ],
+        "date": "2024-06-15",
+        "year": 2024,
+        "version_label": "2.0",
+        "version_status": "current",
+        "language": "en",
+        "permissions_policy": "public"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Assay Protocol",
+          "method": "document_properties",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "authors",
+          "value": [
+            "Demo Lab"
+          ],
+          "method": "document_properties",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "date",
+          "value": "2024-06-15",
+          "method": "document_properties",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "year",
+          "value": 2024,
+          "method": "metadata_or_text",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "version_label",
+          "value": "2.0",
+          "method": "document_properties",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "version_status",
+          "value": "current",
+          "method": "document_properties",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/protocol_v2.md",
+          "locator": ""
+        },
+        {
+          "field": "version",
+          "value": "2.0",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row3",
+          "locator": "row 3",
+          "raw_record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          }
+        },
+        {
+          "field": "version_status",
+          "value": "current",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row3",
+          "locator": "row 3",
+          "raw_record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          }
+        },
+        {
+          "field": "aliases",
+          "value": "Protocol v2",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row3",
+          "locator": "row 3",
+          "raw_record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          }
+        },
+        {
+          "field": "supersedes",
+          "value": "protocol_v1.md",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row3",
+          "locator": "row 3",
+          "raw_record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          }
+        },
+        {
+          "field": "permissions_policy",
+          "value": "public",
+          "method": "metadata_record",
+          "source": "library/metadata.csv#row3",
+          "locator": "row 3",
+          "raw_record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          }
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": [
+        {
+          "source": "library/metadata.csv#row3",
+          "record": {
+            "_row": 3,
+            "file": "protocol_v2.md",
+            "alias": "Protocol v2",
+            "version": "2.0",
+            "status": "current",
+            "access": "public",
+            "owner": "Demo Lab",
+            "supersedes": "protocol_v1.md"
+          },
+          "matched_by": "file",
+          "match_score": 100
+        }
+      ]
+    },
+    {
+      "doc_id": "D007",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\validation_a.md",
+      "rel_path": "library/validation_a.md",
+      "name": "validation_a.md",
+      "stem": "validation_a",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 112,
+      "sha256": "5c4f8f9dde4491121bf5d6db43bed4a42f0fd1b067fc434b304449b29e3a8c0c",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\validation_a.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Validation A",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "validation_a.md",
+        "validation_a",
+        "Validation A",
+        "validation a"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": "unversioned",
+      "version_number": [
+        0
+      ],
+      "version_date": null,
+      "stage": "unspecified",
+      "stage_rank": 0,
+      "version_status": "current",
+      "version_confidence": "inferred_most_recent",
+      "version_group": "VG002",
+      "status_evidence": [
+        {
+          "method": "inferred_most_recent",
+          "value": "unversioned",
+          "reason": "no explicit current/superseded designation; highest version/date selected (requires review)"
+        }
+      ],
+      "duplicate_of": null,
+      "content_similarity": {
+        "D001": 0.0,
+        "D005": 0.0,
+        "D006": 0.0,
+        "D008": 0.3333
+      },
+      "paragraph_count": 2,
+      "chunk_count": 3,
+      "metadata": {
+        "title": "Validation A",
+        "language": "en"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Validation A",
+          "method": "first_heading",
+          "source": "library/validation_a.md",
+          "locator": "para 1"
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/validation_a.md",
+          "locator": ""
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    },
+    {
+      "doc_id": "D008",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\validation_b.md",
+      "rel_path": "library/validation_b.md",
+      "name": "validation_b.md",
+      "stem": "validation_b",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "document",
+      "roles": [
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 112,
+      "sha256": "4169bd0c1cfc19ae05154f183469a52a234a2045957091f56bb3c8b47f0cc29f",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\validation_b.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Validation B",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "validation_b.md",
+        "validation_b",
+        "Validation B",
+        "validation b"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": "unversioned",
+      "version_number": [
+        0
+      ],
+      "version_date": null,
+      "stage": "unspecified",
+      "stage_rank": 0,
+      "version_status": "current",
+      "version_confidence": "inferred_most_recent",
+      "version_group": "VG003",
+      "status_evidence": [
+        {
+          "method": "inferred_most_recent",
+          "value": "unversioned",
+          "reason": "no explicit current/superseded designation; highest version/date selected (requires review)"
+        }
+      ],
+      "duplicate_of": null,
+      "content_similarity": {
+        "D001": 0.0,
+        "D005": 0.0,
+        "D006": 0.0,
+        "D007": 0.3333
+      },
+      "paragraph_count": 2,
+      "chunk_count": 3,
+      "metadata": {
+        "title": "Validation B",
+        "language": "en"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Validation B",
+          "method": "first_heading",
+          "source": "library/validation_b.md",
+          "locator": "para 1"
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/validation_b.md",
+          "locator": ""
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    },
+    {
+      "doc_id": "D009",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\version_notes.md",
+      "rel_path": "library/version_notes.md",
+      "name": "version_notes.md",
+      "stem": "version_notes",
+      "extension": ".md",
+      "mime": "text/markdown",
+      "file_type": "markdown",
+      "role": "administrative_note",
+      "roles": [
+        "administrative_note",
+        "document"
+      ],
+      "is_declared_material": true,
+      "size_bytes": 247,
+      "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+      "modified_time": "2026-12-20T04:26:29Z",
+      "permissions": {
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\version_notes.md",
+        "readable": true,
+        "mode_octal": "0o666",
+        "read_bits": true,
+        "write_bits": true,
+        "execute_bits": false,
+        "symlink": false,
+        "symlink_target": null,
+        "inside_root": true,
+        "access_class": "public_read",
+        "reason": null,
+        "process_readable": true
+      },
+      "status": "ok",
+      "readable": true,
+      "extractor": "markdown",
+      "encoding": "utf-8",
+      "encoding_recovered": false,
+      "lossy": false,
+      "ocr_used": false,
+      "ocr_confidence": null,
+      "extraction_warnings": [],
+      "extraction_reason": null,
+      "title": "Administrative Version Notes",
+      "authors": [],
+      "year": null,
+      "date": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [
+        "version_notes.md",
+        "version_notes",
+        "Administrative Version Notes",
+        "version notes"
+      ],
+      "explicit_version": null,
+      "explicit_status": null,
+      "version_label": null,
+      "version_number": [],
+      "version_date": null,
+      "version_status": "reference",
+      "version_confidence": "not_applicable_reference_document",
+      "version_group": null,
+      "status_evidence": [],
+      "duplicate_of": null,
+      "content_similarity": {},
+      "paragraph_count": 4,
+      "chunk_count": 5,
+      "metadata": {
+        "title": "Administrative Version Notes",
+        "language": "en"
+      },
+      "metadata_provenance": [
+        {
+          "field": "title",
+          "value": "Administrative Version Notes",
+          "method": "first_heading",
+          "source": "library/version_notes.md",
+          "locator": "para 1"
+        },
+        {
+          "field": "language",
+          "value": "en",
+          "method": "text_statistics",
+          "source": "library/version_notes.md",
+          "locator": ""
+        }
+      ],
+      "metadata_conflicts": [],
+      "metadata_conflict_values": {},
+      "sidecar_records": []
+    }
+  ],
+  "directories": [
+    {
+      "rel_path": ".",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo",
+      "depth": 0,
+      "direct_files": 0,
+      "total_files": 9,
+      "total_bytes": 1705,
+      "subdirs": [
+        "library"
+      ],
+      "empty": false,
+      "readable": true,
+      "mode_octal": "0o777"
+    },
+    {
+      "rel_path": "library",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library",
+      "depth": 1,
+      "direct_files": 8,
+      "total_files": 9,
+      "total_bytes": 1705,
+      "subdirs": [
+        "archive"
+      ],
+      "empty": false,
+      "readable": true,
+      "mode_octal": "0o777"
+    },
+    {
+      "rel_path": "library/archive",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library\\archive",
+      "depth": 2,
+      "direct_files": 1,
+      "total_files": 1,
+      "total_bytes": 245,
+      "subdirs": [],
+      "empty": false,
+      "readable": true,
+      "mode_octal": "0o777"
+    }
+  ],
+  "control_files": [
+    {
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\case.json",
+      "rel_path": "case.json",
+      "name": "case.json",
+      "size_bytes": 1704,
+      "sha256": "b828f89c45e504fa40f66600d74bdd19ea1893fed56644286a471999c45c6b0c"
+    },
+    {
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\task.md",
+      "rel_path": "task.md",
+      "name": "task.md",
+      "size_bytes": 697,
+      "sha256": "d42c71374597a5a1b78e22c5d218aad94bf58177ae68381ec5b877b8d8d8de8e"
+    }
+  ],
+  "declared_materials": [
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\library"
+  ],
+  "missing_declared_materials": [],
+  "library_digest": "c1b37c247985e46401ed27b87361642ae1e1c2bce36b408cc90be9784951594c"
+}

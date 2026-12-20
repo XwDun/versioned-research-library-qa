@@ -1,0 +1,152 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "case_id_matches",
+      "ok": true,
+      "message": "result.case_id='demo-case-01' must match case.case_id='demo-case-01'"
+    },
+    {
+      "id": "status_valid",
+      "ok": true,
+      "message": "status must be one of ['cannot_determine', 'failed', 'partial', 'refused', 'success', 'success_with_warnings', 'unable']; got 'success_with_warnings'"
+    },
+    {
+      "id": "contract_fields_present",
+      "ok": true,
+      "message": "missing output_contract fields: none"
+    },
+    {
+      "id": "inventory_present",
+      "ok": true,
+      "message": "inventory.documents/files must be a non-empty list"
+    },
+    {
+      "id": "section_directories",
+      "ok": true,
+      "message": "top-level section 'directories' should be present and non-empty"
+    },
+    {
+      "id": "section_metadata",
+      "ok": true,
+      "message": "top-level section 'metadata' should be present and non-empty"
+    },
+    {
+      "id": "section_versions",
+      "ok": true,
+      "message": "top-level section 'versions' should be present and non-empty"
+    },
+    {
+      "id": "section_permissions",
+      "ok": true,
+      "message": "top-level section 'permissions' should be present and non-empty"
+    },
+    {
+      "id": "section_duplicates_present",
+      "ok": true,
+      "message": "top-level section 'duplicates' should be present"
+    },
+    {
+      "id": "section_aliases_present",
+      "ok": true,
+      "message": "top-level section 'aliases' should be present"
+    },
+    {
+      "id": "section_uncertainty_present",
+      "ok": true,
+      "message": "top-level section 'uncertainty' should be present"
+    },
+    {
+      "id": "section_conflicts_present",
+      "ok": true,
+      "message": "top-level section 'conflicts' should be present"
+    },
+    {
+      "id": "section_operations_present",
+      "ok": true,
+      "message": "top-level section 'operations' should be present"
+    },
+    {
+      "id": "section_recovery_present",
+      "ok": true,
+      "message": "top-level section 'recovery' should be present"
+    },
+    {
+      "id": "status_reason_present",
+      "ok": true,
+      "message": "status_reason should explain the outcome"
+    },
+    {
+      "id": "sources_present",
+      "ok": true,
+      "message": "sources section should record input provenance"
+    },
+    {
+      "id": "citations_valid",
+      "ok": true,
+      "message": "0 invalid citation(s) found"
+    },
+    {
+      "id": "claims_cited",
+      "ok": true,
+      "message": "0 claim(s) lack citations"
+    },
+    {
+      "id": "questions_covered",
+      "ok": true,
+      "message": "case questions missing from answers: none"
+    },
+    {
+      "id": "artifacts_present",
+      "ok": true,
+      "message": "artifact file checks completed"
+    }
+  ],
+  "stats": {
+    "case_id": "demo-case-01",
+    "contract": {
+      "contract_present": true,
+      "contract_keys": [
+        "inventory",
+        "metadata",
+        "versions",
+        "duplicates",
+        "permissions",
+        "answers",
+        "operations",
+        "uncertainty"
+      ],
+      "present": [
+        "inventory",
+        "metadata",
+        "versions",
+        "duplicates",
+        "permissions",
+        "answers",
+        "operations",
+        "uncertainty"
+      ],
+      "missing": [],
+      "empty": [],
+      "ok": true
+    },
+    "documents": 9,
+    "citations": {
+      "total": 13,
+      "valid": 13,
+      "invalid": 0,
+      "missing_cite_claims": 0,
+      "answers": 8
+    },
+    "questions": {
+      "expected": 8,
+      "answers": 8,
+      "missing": []
+    },
+    "artifacts_checked": 17
+  },
+  "case": "_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\case.json",
+  "result": "C:\\Users\\phrixa\\Desktop\\第六期\\科研2\\_v167473_out\\result.json"
+}

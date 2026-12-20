@@ -1,0 +1,248 @@
+{
+  "groups": [
+    {
+      "group_id": "VG001",
+      "single_member": false,
+      "identity_keys": [
+        "protocol",
+        "protocol v2"
+      ],
+      "current_doc_id": "D006",
+      "current_doc_ids": [
+        "D006"
+      ],
+      "members": [
+        {
+          "doc_id": "D005",
+          "rel_path": "library/protocol_v1.md",
+          "name": "protocol_v1.md",
+          "version_label": "v1",
+          "version_number": [
+            1
+          ],
+          "version_date": "2023-03-10",
+          "stage": "unspecified",
+          "version_status": "superseded",
+          "version_confidence": "explicit_note_or_metadata",
+          "sha256": "b740a616e021ee306ae78bdf3580ae0b9050a340433d29e01df1d93b14533e85",
+          "readable": true,
+          "duplicate_of": null,
+          "status_evidence": [
+            {
+              "source": "metadata_record",
+              "value": "superseded",
+              "method": "explicit_status_field"
+            },
+            {
+              "doc_id": "D006",
+              "rel_path": "library/protocol_v2.md",
+              "method": "metadata_supersedes",
+              "quote": "D006 supersedes D005"
+            },
+            {
+              "doc_id": "D009",
+              "rel_path": "library/version_notes.md",
+              "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+              "locator": "Administrative Version Notes | para 3",
+              "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+              "page": null,
+              "section": "Administrative Version Notes",
+              "paragraph": 3
+            }
+          ]
+        },
+        {
+          "doc_id": "D001",
+          "rel_path": "library/archive/protocol_v2_copy.md",
+          "name": "protocol_v2_copy.md",
+          "version_label": "v2",
+          "version_number": [
+            2
+          ],
+          "version_date": "2024-06-15",
+          "stage": "current_candidate",
+          "version_status": "current",
+          "version_confidence": "explicit_note_or_metadata",
+          "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+          "readable": true,
+          "duplicate_of": "D006",
+          "status_evidence": [
+            {
+              "source": "metadata_record",
+              "value": "current",
+              "method": "explicit_status_field"
+            },
+            {
+              "doc_id": "D006",
+              "rel_path": "library/protocol_v2.md",
+              "method": "metadata_supersedes",
+              "quote": "D006 supersedes D005"
+            },
+            {
+              "doc_id": "D009",
+              "rel_path": "library/version_notes.md",
+              "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+              "locator": "Administrative Version Notes | para 2",
+              "quote": "- The current version of the Assay Protocol is protocol_v2.md.",
+              "page": null,
+              "section": "Administrative Version Notes",
+              "paragraph": 2
+            },
+            {
+              "doc_id": "D009",
+              "rel_path": "library/version_notes.md",
+              "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+              "locator": "Administrative Version Notes | para 3",
+              "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+              "page": null,
+              "section": "Administrative Version Notes",
+              "paragraph": 3
+            },
+            {
+              "method": "exact_duplicate_alias",
+              "of": "D006",
+              "reason": "byte-identical SHA-256; alias inherits canonical version status"
+            }
+          ]
+        },
+        {
+          "doc_id": "D006",
+          "rel_path": "library/protocol_v2.md",
+          "name": "protocol_v2.md",
+          "version_label": "v2",
+          "version_number": [
+            2
+          ],
+          "version_date": "2024-06-15",
+          "stage": "current_candidate",
+          "version_status": "current",
+          "version_confidence": "explicit_note_or_metadata",
+          "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+          "readable": true,
+          "duplicate_of": null,
+          "status_evidence": [
+            {
+              "source": "metadata_record",
+              "value": "current",
+              "method": "explicit_status_field"
+            },
+            {
+              "doc_id": "D006",
+              "rel_path": "library/protocol_v2.md",
+              "method": "metadata_supersedes",
+              "quote": "D006 supersedes D005"
+            },
+            {
+              "doc_id": "D009",
+              "rel_path": "library/version_notes.md",
+              "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+              "locator": "Administrative Version Notes | para 2",
+              "quote": "- The current version of the Assay Protocol is protocol_v2.md.",
+              "page": null,
+              "section": "Administrative Version Notes",
+              "paragraph": 2
+            },
+            {
+              "doc_id": "D009",
+              "rel_path": "library/version_notes.md",
+              "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+              "locator": "Administrative Version Notes | para 3",
+              "quote": "- protocol_v2.md supersedes protocol_v1.md.",
+              "page": null,
+              "section": "Administrative Version Notes",
+              "paragraph": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "VG002",
+      "single_member": true,
+      "identity_keys": [
+        "validation a"
+      ],
+      "current_doc_id": "D007",
+      "current_doc_ids": [
+        "D007"
+      ],
+      "members": [
+        {
+          "doc_id": "D007",
+          "rel_path": "library/validation_a.md",
+          "name": "validation_a.md",
+          "version_label": "unversioned",
+          "version_number": [
+            0
+          ],
+          "version_date": null,
+          "stage": "unspecified",
+          "version_status": "current",
+          "version_confidence": "inferred_most_recent",
+          "sha256": "5c4f8f9dde4491121bf5d6db43bed4a42f0fd1b067fc434b304449b29e3a8c0c",
+          "readable": true,
+          "duplicate_of": null,
+          "status_evidence": [
+            {
+              "method": "inferred_most_recent",
+              "value": "unversioned",
+              "reason": "no explicit current/superseded designation; highest version/date selected (requires review)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "VG003",
+      "single_member": true,
+      "identity_keys": [
+        "validation b"
+      ],
+      "current_doc_id": "D008",
+      "current_doc_ids": [
+        "D008"
+      ],
+      "members": [
+        {
+          "doc_id": "D008",
+          "rel_path": "library/validation_b.md",
+          "name": "validation_b.md",
+          "version_label": "unversioned",
+          "version_number": [
+            0
+          ],
+          "version_date": null,
+          "stage": "unspecified",
+          "version_status": "current",
+          "version_confidence": "inferred_most_recent",
+          "sha256": "4169bd0c1cfc19ae05154f183469a52a234a2045957091f56bb3c8b47f0cc29f",
+          "readable": true,
+          "duplicate_of": null,
+          "status_evidence": [
+            {
+              "method": "inferred_most_recent",
+              "value": "unversioned",
+              "reason": "no explicit current/superseded designation; highest version/date selected (requires review)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "D006",
+      "to": "D005",
+      "relation": "supersedes",
+      "explicit": true,
+      "evidence": [
+        {
+          "doc_id": "D006",
+          "rel_path": "library/protocol_v2.md",
+          "method": "metadata_supersedes",
+          "quote": "D006 supersedes D005"
+        }
+      ]
+    }
+  ]
+}

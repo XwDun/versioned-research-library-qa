@@ -1,0 +1,49 @@
+{
+  "attempt_id": 167473,
+  "challenge_id": "challenge-80dd5ddc",
+  "status": "scored",
+  "outcome": "partial",
+  "score": 68.6667,
+  "execStatus": "completed",
+  "createdAt": "2026-12-17T04:39:54+00:00",
+  "updatedAt": "2026-12-19T19:52:35+00:00",
+  "modelTag": "deepseek-v4.1-flash-1214",
+  "harness": "dsh",
+  "resultsJson": {
+    "harbor_errors": 0,
+    "harbor_reward": 0.68666667,
+    "harbor_score": 68.666667,
+    "harbor_status": "scored",
+    "score_percent": 68.666667,
+    "scored_by": "playground-worker/harbor-lbg",
+    "trace_score": null,
+    "trace_score_engine": null
+  },
+  "scorecard": {
+    "harbor_replay_executed": 1,
+    "harbor_reward": 0.68666667,
+    "harbor_score": 68.666667,
+    "trace_score": null
+  },
+  "scoringDetails": {
+    "gradable": true,
+    "harbor_reward": 0.68666667,
+    "playground_score": 68.666667,
+    "source": "harbor_worker",
+    "summary": "Received and graded in full. Solid — refine for a more complete and rigorous solution.",
+    "total_score": 68.666667,
+    "trace_factor": 1.0
+  },
+  "scoringState": {
+    "actionNeeded": null,
+    "displayScore": 68.6667,
+    "overrideInEffect": false,
+    "provisionalScore": null,
+    "scoreIsFinal": true,
+    "scoreMax": 100.0,
+    "state": "final",
+    "workerStatus": null,
+    "zeroEvidence": {},
+    "zeroReason": null
+  }
+}

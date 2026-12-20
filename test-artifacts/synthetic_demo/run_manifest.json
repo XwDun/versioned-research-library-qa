@@ -1,0 +1,157 @@
+{
+  "case_id": "demo-case-01",
+  "generated_at": "2026-12-20T04:26:36Z",
+  "inputs": {
+    "case": {
+      "path": "_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\case.json",
+      "sha256": "b828f89c45e504fa40f66600d74bdd19ea1893fed56644286a471999c45c6b0c"
+    },
+    "task": {
+      "path": "_v167473_snapshot\\challenges\\challenge-80dd5ddc\\assets\\minimal-demo\\task.md",
+      "sha256": "d42c71374597a5a1b78e22c5d218aad94bf58177ae68381ec5b877b8d8d8de8e"
+    },
+    "documents": [
+      {
+        "doc_id": "D001",
+        "rel_path": "library/archive/protocol_v2_copy.md",
+        "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D002",
+        "rel_path": "library/catalog.json",
+        "sha256": "55db090be86604d0ec8e7c260c9d31d7e2ce363bf5cfe89b67812e831c3c20fe",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D003",
+        "rel_path": "library/empty.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "empty"
+      },
+      {
+        "doc_id": "D004",
+        "rel_path": "library/metadata.csv",
+        "sha256": "3e09f4ee5ed594cf8decf873adc662b999e3141d7871c24aa6a49dc086070fd8",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D005",
+        "rel_path": "library/protocol_v1.md",
+        "sha256": "b740a616e021ee306ae78bdf3580ae0b9050a340433d29e01df1d93b14533e85",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D006",
+        "rel_path": "library/protocol_v2.md",
+        "sha256": "bae5d34a97cea4dcaca89aa7af8dc13d865129d7d4b94c9493d9bdc6dbe5cdf1",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D007",
+        "rel_path": "library/validation_a.md",
+        "sha256": "5c4f8f9dde4491121bf5d6db43bed4a42f0fd1b067fc434b304449b29e3a8c0c",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D008",
+        "rel_path": "library/validation_b.md",
+        "sha256": "4169bd0c1cfc19ae05154f183469a52a234a2045957091f56bb3c8b47f0cc29f",
+        "status": "ok"
+      },
+      {
+        "doc_id": "D009",
+        "rel_path": "library/version_notes.md",
+        "sha256": "9c6fe0883edb782e38e5f153dd1819f2d0d840e1eb476119b77a62ff1da97d02",
+        "status": "ok"
+      }
+    ],
+    "library_digest": "c1b37c247985e46401ed27b87361642ae1e1c2bce36b408cc90be9784951594c"
+  },
+  "outputs": [
+    {
+      "path": "duplicates.json",
+      "sha256": "0939f86cd3883304c86dd615af789b94ad606bbf35af959868c415cd13d8b324",
+      "bytes": 830
+    },
+    {
+      "path": "evidence_index.json",
+      "sha256": "ece1a867f67559dbdc977f93af67b59662074a5e6e0285fcbb6d99df9feb27aa",
+      "bytes": 16027
+    },
+    {
+      "path": "index_manifest.json",
+      "sha256": "93be0acfde571ea1842abfb9dbdd201bccddce39f7f54d21b82a2796f37f6ef4",
+      "bytes": 151
+    },
+    {
+      "path": "inventory.json",
+      "sha256": "fcf31df27f2a4b746451ebc699fd2e9e6d080620ebe58b449120cbf98d1b7448",
+      "bytes": 44059
+    },
+    {
+      "path": "metadata.csv",
+      "sha256": "8b8ffeb7bf245ffdbe573c8224ba1ce0f11a88f8abd9552ba1f9d4e8ef402726",
+      "bytes": 2055
+    },
+    {
+      "path": "metadata.json",
+      "sha256": "9ad65e4542c3eceddeaff1d6c84f3a64f008ec6efa6b02d29e2febf0598d346e",
+      "bytes": 18099
+    },
+    {
+      "path": "operations_log.jsonl",
+      "sha256": "26b5476630c43727fc67c9749e246c9acb41329b463526288b3e14b695d5e7fa",
+      "bytes": 7014
+    },
+    {
+      "path": "organization_plan.json",
+      "sha256": "a5dadc97d6410226453e47458d64393e45a1afc7f93e6b8421966a247e952c77",
+      "bytes": 2768
+    },
+    {
+      "path": "permissions.json",
+      "sha256": "fbddc1ae6dca08d806fd74eda84281e9ba251de5b83453994ec08b4521f814cf",
+      "bytes": 2625
+    },
+    {
+      "path": "recovery_log.json",
+      "sha256": "409c9ffe212f3e98114e6b21185453bdb3dac05609bfe825fb107c64107eeab7",
+      "bytes": 6686
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "f5a059f1fbd1325c3f07b612411af5cd6ccaf67be1f44443f52c30e11c671b1a",
+      "bytes": 12148
+    },
+    {
+      "path": "result.json",
+      "sha256": "05118a390ac91f2cd0b7676ef027ae0999e0c84296ce735e68f52f86c06bf581",
+      "bytes": 368220
+    },
+    {
+      "path": "search_index.sqlite",
+      "sha256": "a2e21a81847ca9917966173f7dc1f46e43a0b4ed6cf27ea8a603713089557802",
+      "bytes": 151552
+    },
+    {
+      "path": "searches.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "self_check.json",
+      "sha256": "a4ae61d7670b236235aa9391fe18b66ff7a654cfc45c0e4b222fa5c304755aec",
+      "bytes": 3853
+    },
+    {
+      "path": "version_graph.json",
+      "sha256": "32583203fb40041920380c540444d4989746e6856813e85f0c3254288dc6a6ae",
+      "bytes": 8117
+    }
+  ],
+  "tool_versions": {
+    "python": "3.14.7",
+    "kb_repair": "versioned-kb-qa/1.0"
+  }
+}
